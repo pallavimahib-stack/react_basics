@@ -1,0 +1,4 @@
+/* Cleared default Vite styles to use index.css exclusively */
+.app {
+  width: 100%;
+}
